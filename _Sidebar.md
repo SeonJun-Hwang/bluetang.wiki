@@ -1,5 +1,5 @@
 ## 사용법
-- [How to use?](https://github.com/SeonJun-Hwang/bluetang/wiki/How-to-use-%3F)
+- [How to use?](https://github.com/SeonJun-Hwang/bluetang/wiki/How-to-use%3F)
 - [Animation](https://github.com/SeonJun-Hwang/bluetang/wiki/Animation)
 
 ## Samples
