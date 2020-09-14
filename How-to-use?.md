@@ -19,7 +19,7 @@
 
 ## Notice
 ```text
-Harry의 들여쓰기 기준은 2칸입니다.
+들여쓰기 기준은 2칸입니다.
 0, 1칸의 공백의 Indent Level은 0입니다.
 일부 토큰에서는 시작 전 공백을 허용하지 않습니다.
 ```
@@ -307,4 +307,4 @@ All cases are good 👍
 
 [👆Go Top](#Tags)
 
-애니메이션의 종류에 대해 자세히 알고싶다면 [이곳](https://github.daumkakao.com/nick-sj/Harry/wiki/Animation)을 클릭해주세요
+애니메이션의 종류에 대해 자세히 알고싶다면 [이곳](https://github.com/SeonJun-Hwang/bluetang/wiki/Animation)을 클릭해주세요
